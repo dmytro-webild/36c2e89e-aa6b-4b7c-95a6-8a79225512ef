@@ -146,7 +146,7 @@ export default function LandingPage() {
           description: "Strategies designed for long-term scalability and success.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/coworkers-working-office_23-2147807981.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/coworkers-working-office_23-2147807981.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -184,7 +184,7 @@ export default function LandingPage() {
             bentoComponent: "reveal-icon",
             icon: Monitor,
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/coworkers-working-office_23-2147807981.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/coworkers-working-office_23-2147807981.jpg?_wi=2",
           imageAlt: "modern green digital abstract background",
         },
       ]}
