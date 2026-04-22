@@ -94,13 +94,13 @@ export default function LandingPage() {
             useInvertedBackground={false}
             features={[
               {
-                title: "Paid Ads Mastery", description: "High-performing Google and Social Ads.", bentoComponent: { bentoComponent: "reveal-icon", icon: Zap },
+                title: "Paid Ads Mastery", description: "High-performing Google and Social Ads.", bentoComponent: "reveal-icon", icon: Zap,
                 imageSrc: "http://img.b2bpic.net/free-photo/lights-prisms-effect-close-up_23-2148917880.jpg", imageAlt: "modern green digital abstract background"},
               {
-                title: "Conversion Rate Optimization", description: "Turning traffic into loyal customers.", bentoComponent: { bentoComponent: "reveal-icon", icon: TrendingUp },
+                title: "Conversion Rate Optimization", description: "Turning traffic into loyal customers.", bentoComponent: "reveal-icon", icon: TrendingUp,
                 imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CiH4Xfzp0lBwuHDPObJrWvrKZ6/uploaded-1776861372451-ecpobk6o.png", imageAlt: "modern green digital abstract background"},
               {
-                title: "Custom Web Solutions", description: "Scalable sites for modern business.", bentoComponent: { bentoComponent: "reveal-icon", icon: Monitor },
+                title: "Custom Web Solutions", description: "Scalable sites for modern business.", bentoComponent: "reveal-icon", icon: Monitor,
                 imageSrc: "http://img.b2bpic.net/free-photo/coworkers-working-office_23-2147807981.jpg", imageAlt: "modern green digital abstract background"},
             ]}
             title="Our Core Services"
